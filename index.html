@@ -3,1048 +3,1107 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mi Página Web</title>
+    <title>Concurso</title>
     <link rel="stylesheet" href="./src/css/main.css" />
     <script src="./src/js/main.js" defer></script>
     <link rel="icon" type="image/png" href="./src/img/favicon.png" />
   </head>
   <body>
-    <section class="section1" id="section1">
-      <div class="d-flex d-row justify-content-center align-items-center">
-        <img class="main-santa" src="./src/img/santa.png" alt="Santa" />
-        <div class="d-flex justify-content-center align-items-center flex-column text-center p-1">
-          <h1>¡Feliz Navidad!</h1>
-          <h2>Juan Ignacio y Camila Aylen Lopez</h2>
-          <div class="btn-sb">
-              <h3 class="btn-sb-text">Continuar</h3>
-              <img src="./src/img/snowmanStatic.png" alt="Snowman" class="btn-sb-sm btn-sb-sm-left btn-sb-static" />
-              <img src="./src/img/snowmanStatic.png" alt="Snowman" class="btn-sb-sm btn-sb-sm-right btn-sb-static" />
-              <img src="./src/img/snowman.png" alt="" class="btn-sb-sm btn-sb-sm-left btn-sb-animated" />
-              <img src="./src/img/snowman.png" alt="" class="btn-sb-sm btn-sb-sm-right btn-sb-animated" />
-              <img src="./src/img/snowfloor.png" alt="Snowfloor" class="btn-sb-sf" />
+    <div class="opening-stage" id="openingStage">
+      <section id="section1">
+        <div class="section1-content">
+          <div class="d-flex d-row justify-content-center align-items-center">
+            <img
+              class="main-santa"
+              src="./src/img/santa.png"
+              alt="Santa"
+              id="santa"
+            />
+            <div
+              class="d-flex justify-content-center align-items-center flex-column text-center p-1 w-100 h-100" id="mainS1"
+            >
+              <h1>¡Feliz Navidad!</h1>
+              <h2>Juan Ignacio y Camila Aylen Lopez</h2>
+              <div class="btn-sb" onclick="continueToNextSection(2)">
+                <h3 class="btn-sb-text">Continuar</h3>
+                <img
+                  src="./src/img/snowman.png"
+                  alt=""
+                  class="btn-sb-sm btn-sb-sm-left btn-sb-animated"
+                />
+                <img
+                  src="./src/img/snowman.png"
+                  alt=""
+                  class="btn-sb-sm btn-sb-sm-right btn-sb-animated"
+                />
+                <img
+                  src="./src/img/snowfloor.png"
+                  alt="Snowfloor"
+                  class="btn-sb-sf"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-icons">
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+              <div>
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+                <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
+                <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
+              </div>
+            </div>
+          </div>
+          <img
+            src="./src/img/guirnalda2.png"
+            alt="Guirnalda 2"
+            class="guirnalda2"
+          />
+          <div class="topbar">
+            <img src="./src/img/guirnalda2.png" alt="Guirnalda 2" />
+            <img src="./src/img/guirnalda2.png" alt="Guirnalda 2" />
+            <a href="#section2">Escribe tu carta</a>
+            <a href="#section3">Calendario</a>
           </div>
         </div>
-      </div>
-
-      <div class="bg-icons">
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
+        <div class="guirnaldas">
+          <img src="./src/img/guirnalda1.png" alt="Guirnalda 1" />
+          <img src="./src/img/guirnalda1.png" alt="Guirnalda 1" />
+          <img src="./src/img/guirnalda1.png" alt="Guirnalda 1" />
+          <img src="./src/img/guirnalda1.png" alt="Guirnalda 1" />
+          <img src="./src/img/guirnalda1.png" alt="Guirnalda 1" />
         </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-        <div class="row">
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-          <div>
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-            <img src="./src/img/iconsBg/1.png" alt="Bola 1" />
-            <img src="./src/img/iconsBg/2.png" alt="Bola 2" />
-          </div>
-        </div>
-      </div>
-      <img src="./src/img/guirnalda2.png" alt="Guirnalda 2" class="guirnalda2" />
-    </section>
-
-    <div class="topbar">
-      <a href="#section2">Escribe tu carta</a>
-      <a href="#section3">Calendario</a>
+      </section>
     </div>
-    
-      <div class="guirnaldas">
-        <img src="./src/img/guirnalda1.png" alt="Guirnalda 1" />
-        <img src="./src/img/guirnalda1.png" alt="Guirnalda 1" />
-        <img src="./src/img/guirnalda1.png" alt="Guirnalda 1" />
-        <img src="./src/img/guirnalda1.png" alt="Guirnalda 1" />
-        <img src="./src/img/guirnalda1.png" alt="Guirnalda 1" />
+
+    <div class="gift-reveal">
+      <div class="gift-composition" id="giftComposition">
+        <img class="gift-piece" src="./src/img/envoltorio/1.png" alt="" />
+        <img class="gift-piece" src="./src/img/envoltorio/2.png" alt="" />
+        <img class="gift-piece" src="./src/img/envoltorio/3.png" alt="" />
+        <img class="gift-piece" src="./src/img/envoltorio/4.png" alt="" />
       </div>
+      <div class="scroll-hint" id="scrollHint">
+        Desliza hacia abajo
+        <span aria-hidden="true"></span>
+      </div>
+    </div>
+
     <section id="section2">
-      <img src="./src/img/snowman.png" alt="Guirnalda 2" class="guirnalda2" />
+      <div class="carta">
+        <div class="pliegue"></div>
+        <div class="frente"></div>
+        <div class="papel">
+          <h3>Querido Santa,</h3>
+          <textarea
+            name="cartaTextarea"
+            id="cartaTextarea"
+            rows="1"
+            placeholder="Escribe tu carta aquí... mejor que sea larga ;)"></textarea>
+        </div>
+        <div class="fondo"></div>
+        <p class="letter-limit-message" id="letterLimitMessage" role="status" aria-live="polite" hidden>
+          A ver, esos ya son demasiados regalos, ¿no?
+        </p>
+      </div>
+      <div class="d-flex flex-column text-center p-1 w-100">
+        <h1>¡Escribe tu carta a Santa!</h1>
+        <h2>Espero que te hayas portado bien</h2>
+      </div>
     </section>
+    <section></section>
   </body>
 </html>
