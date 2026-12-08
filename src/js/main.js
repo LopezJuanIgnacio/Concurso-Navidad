@@ -374,6 +374,7 @@ resizeLetterPaper();
   const h1Main = document.querySelector("#section2 h1");
   const h2Main = document.querySelector("#section2 h2");
   const grinch = document.querySelector(".grinch");
+  const grinchSource = new URL(grinch.getAttribute("src"), document.baseURI);
 
 function enviarCarta() {
   btnEnviar.classList.add("falloff");
@@ -384,6 +385,10 @@ function enviarCarta() {
     btnCont.hidden = false;
     btnEnviar.hidden = true;
     letterCard.hidden = true;
+    //Ejecutar el gif desde el inicio para que se vea la animacion completa
+    const restartedGrinchSource = new URL(grinchSource);
+    restartedGrinchSource.searchParams.set("restart", Date.now());
+    grinch.src = restartedGrinchSource.href;
     grinch.hidden = false;
     setTimeout(() => {
       grinch.hidden = true;
