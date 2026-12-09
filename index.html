@@ -9,7 +9,7 @@
     <link rel="icon" type="image/png" href="./src/img/favicon.png" />
   </head>
   <body>
-    <div class="opening-stage" id="openingStage">
+    <div class="wrapperInicio" id="wrapperInicio">
       <section id="section1">
         <div class="section1-content">
           <div class="d-flex d-row justify-content-center align-items-center">
@@ -24,7 +24,7 @@
             >
               <h1>¡Feliz Navidad!</h1>
               <h2>Juan Ignacio y Camila Aylen Lopez</h2>
-              <div class="btn-sb" onclick="continueToNextSection(2)">
+              <div class="btn-sb" onclick="continuar(2)">
                 <h3 class="btn-sb-text">Continuar</h3>
                 <img
                   src="./src/img/snowman.png"
@@ -1069,14 +1069,14 @@
       </section>
     </div>
 
-    <div class="gift-reveal">
-      <div class="gift-composition" id="giftComposition">
+    <div class="regalo">
+      <div class="regaloImagenes" id="regaloImagenes">
         <img class="gift-piece" src="./src/img/envoltorio/1.png" alt="" />
         <img class="gift-piece" src="./src/img/envoltorio/2.png" alt="" />
         <img class="gift-piece" src="./src/img/envoltorio/3.png" alt="" />
         <img class="gift-piece" src="./src/img/envoltorio/4.png" alt="" />
       </div>
-      <div class="scroll-hint" id="scrollHint">
+      <div class="pista" id="pista">
         Desliza hacia abajo
         <span aria-hidden="true"></span>
       </div>
@@ -1110,7 +1110,7 @@
             placeholder="Escribe tu carta aquí... mejor que sea larga ;)"></textarea>
         </div>
         <div class="fondo"></div>
-        <p class="limite-regalos" id="letterLimitMessage" role="status" aria-live="polite" hidden>
+        <p class="mensajeLimite" id="mensajeLimite" role="status" aria-live="polite" hidden>
           A ver, esos ya son demasiados regalos, ¿no?
         </p>
       </div>
@@ -1153,7 +1153,7 @@
                   class="btn-sb-sf"
                 />
               </div>
-            <div class="btn-sb" onclick="continueToNextSection(3)" hidden id="continueButtonS2">
+            <div class="btn-sb" onclick="continuar(3)" hidden id="continueButtonS2">
                 <h3 class="btn-sb-text">Continuar</h3>
                 <img
                   src="./src/img/snowman.png"
@@ -1184,6 +1184,28 @@
         <img src="./src/img/regalos.png" alt="Regalos" />
         <img src="./src/img/regalos.png" alt="Regalos" />
       </div>
+      <div class="d-flex justify-content-center align-items-center flex-column text-center p-1 w-100" id="mainS2">
+        <h1>¡Calendario de Adviento!</h1>
+        <h2>No los intentes canjear, no habia presupuesto para codigos reales...</h2>
+            <div class="btn-sb" onclick="continuar(4)">
+                <h3 class="btn-sb-text">Continuar</h3>
+                <img
+                  src="./src/img/snowman.png"
+                  alt=""
+                  class="btn-sb-sm btn-sb-sm-left btn-sb-animated"
+                />
+                <img
+                  src="./src/img/snowman.png"
+                  alt=""
+                  class="btn-sb-sm btn-sb-sm-right btn-sb-animated"
+                />
+                <img
+                  src="./src/img/snowfloor.png"
+                  alt="Snowfloor"
+                  class="btn-sb-sf"
+                />
+              </div>
+      </div>
     </section>
     <section id="section4">
       <div class="guirnaldas">
@@ -1194,6 +1216,28 @@
         <img src="./src/img/separador.png" alt="Separador" />
         <img src="./src/img/separador.png" alt="Separador" />
         <img src="./src/img/separador.png" alt="Separador" />
+      </div>
+      <div class="d-flex justify-content-center align-items-center flex-column text-center p-1 w-100" id="mainS2">
+        <h1>¡Feliz Navidad!</h1>
+        <h2>Espero que te haya gustado</h2>
+        <div class="btn-sb" onclick="reiniciar()" >
+                <h3 class="btn-sb-text">Reiniciar</h3>
+                <img
+                  src="./src/img/snowman.png"
+                  alt=""
+                  class="btn-sb-sm btn-sb-sm-left btn-sb-animated"
+                />
+                <img
+                  src="./src/img/snowman.png"
+                  alt=""
+                  class="btn-sb-sm btn-sb-sm-right btn-sb-animated"
+                />
+                <img
+                  src="./src/img/snowfloor.png"
+                  alt="Snowfloor"
+                  class="btn-sb-sf"
+                />
+              </div>
       </div>
     </section>
   </body>

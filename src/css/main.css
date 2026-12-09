@@ -59,12 +59,12 @@ section {
 }
 
 /*Envoltorio*/
-.opening-stage {
+.wrapperInicio {
   position: relative;
   height: 200vh;
   height: 200svh;
 }
-.opening-stage > #section1 {
+.wrapperInicio > #section1 {
   position: sticky;
   top: 0;
   z-index: 2;
@@ -82,17 +82,17 @@ section {
   overflow: hidden;
   isolation: isolate;
 }
-.gift-reveal {
+.regalo {
   position: fixed;
   inset: 0;
   z-index: 20;
   overflow: hidden;
   pointer-events: none;
 }
-.gift-reveal.is-open {
+.regalo.is-open {
   display: none;
 }
-.scroll-hint {
+.pista {
   position: absolute;
   bottom: max(1.25rem, env(safe-area-inset-bottom));
   left: 50%;
@@ -116,7 +116,7 @@ section {
     transform 0.25s ease,
     visibility 0.25s;
 }
-.scroll-hint span {
+.pista span {
   width: 0.55rem;
   height: 0.55rem;
   border-right: 2px solid currentColor;
@@ -124,7 +124,7 @@ section {
   transform: rotate(45deg);
   animation: scroll-cue 1s ease-in-out infinite;
 }
-.scroll-hint.is-hidden {
+.pista.is-hidden {
   opacity: 0;
   visibility: hidden;
   transform: translate(-50%, 0.5rem);
@@ -134,7 +134,7 @@ section {
     transform: translateY(3px) rotate(45deg);
   }
 }
-.gift-composition {
+.regaloImagenes {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -153,7 +153,7 @@ section {
   will-change: transform;
 }
 @media (orientation: landscape) {
-  .gift-composition {
+  .regaloImagenes {
     width: 100svh;
     height: 100vw;
     transform: translate(-50%, -50%) rotate(90deg);
@@ -191,10 +191,9 @@ section div {
 .bg-icons .row img {
   max-width: 100px;
   height: auto;
-  filter: brightness(0.85);
   transition: 1s;
   padding: 0 5px;
-  filter: drop-shadow(6px 8px 10px rgba(0, 0, 0, 0.45));
+  filter: drop-shadow(6px 8px 10px rgba(0, 0, 0, 0.45)) brightness(0.85);
 }
 .bg-icons .row > div {
   flex: 0 0 auto;
@@ -655,7 +654,7 @@ div.d-row {
   color: var(--Cream);
 }
 
-.limite-regalos {
+.mensajeLimite {
   position: absolute;
   top: auto;
   right: auto;
@@ -675,10 +674,10 @@ div.d-row {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
   z-index: 1000;
 }
-.limite-regalos.active {
+.mensajeLimite.active {
   animation: fadein 1s ease-in-out;
 }
-.limite-regalos[hidden] {
+.mensajeLimite[hidden] {
   display: none;
 }
 
@@ -805,4 +804,10 @@ div[hidden] {
   height: auto;
   z-index: 5;
   max-width: 300px;
+}
+
+/* Seccion 3 */
+#section3 {
+  background: linear-gradient(to left, var(--Brown), var(--Cream), var(--Brown));
+  z-index: 2;
 }

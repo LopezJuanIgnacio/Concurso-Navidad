@@ -1,7 +1,8 @@
 const risa = new Audio("./src/sound/risa.mp3");
 const santa = document.getElementById("santa");
 
-// Seccion 1: reproduce el sonido de risa al pulsar sobre Santa Claus.
+// Seccion 1
+
 function risaFunc() {
   risa.currentTime = 0;
   risa.play().catch(function (error) {
@@ -10,57 +11,62 @@ function risaFunc() {
 }
 santa.addEventListener("mousedown", risaFunc);
 
-// Elementos utilizados para animar la apertura del regalo al hacer scroll.
-const openingStage = document.getElementById("openingStage");
-const giftComposition = document.getElementById("giftComposition");
-const scrollHint = document.getElementById("scrollHint");
-const giftReveal = document.querySelector(".gift-reveal");
-const giftPieces = document.querySelectorAll(".gift-piece");
+const wrapperInicio = document.getElementById("wrapperInicio");
+const regaloImagenes = document.getElementById("regaloImagenes");
+const pista = document.getElementById("pista");
+const regalo = document.querySelector(".regalo");
+const pedazos = document.querySelectorAll(".gift-piece");
 
-// Direccion en la que se desplaza cada una de las cuatro partes del regalo.
-const pieceDirections = [
+//Multiplica los desplazamientos haciendo que left: -1* vaya a la izquierda
+const direcciones = [
   [-1, -1],
   [1, -1],
   [-1, 1],
   [1, 1],
 ];
 let openingUpdatePending = false;
-let openingCompleted = false;
+let terminado = false;
 
-// Calcula el progreso del scroll y desplaza las piezas del regalo.
+// Calcula las posiciones de las piezas
 function updateGiftOpening() {
-  if (openingCompleted) return;
+  if (terminado) return;
 
-  const scrollRange = openingStage.offsetHeight - window.innerHeight;
-  const scrolled = -openingStage.getBoundingClientRect().top;
+  //Entre el final del wrapper y la posicion actual, osea, el tamano total a scrollear
+  const scrollRange = wrapperInicio.offsetHeight - window.innerHeight;
+  //Cuanto se ha desplazado desde el inicio del wrapper
+  const scrolled = -wrapperInicio.getBoundingClientRect().top;
+  //Dividimos lo scrolleado entre el total a scrollear para obtener un porcentaje de progreso
+  //Si no hay que scrollear porque se termino entonces da 1
   const progress =
     scrollRange > 0 ? Math.min(Math.max(scrolled / scrollRange, 0), 1) : 1;
-  scrollHint.classList.toggle("is-hidden", scrolled > 0);
+  pista.classList.toggle("is-hidden", scrolled > 0);
 
-  // Al completar la apertura, muestra el regalo revelado y evita mas cambios.
+  // Terminar
   if (progress >= 1) {
-    openingCompleted = true;
-    giftReveal.classList.add("is-open");
+    terminado = true;
+    regalo.classList.add("is-open");
     return;
   }
 
-  // Separa las piezas segun el progreso recorrido en la seccion.
-  const horizontalDistance = giftComposition.offsetWidth * progress * 1.15;
-  const verticalDistance = giftComposition.offsetHeight * progress * 1.15;
+  // El tamano de una pieza por el progreso por un valor medio arbitrario para que se vea bonito
+  const x = regaloImagenes.offsetWidth * progress * 1.15;
+  const y = regaloImagenes.offsetHeight * progress * 1.15;
 
-  giftPieces.forEach(function (piece, index) {
-    piece.style.setProperty(
+  //En el css hay un translate que usa esta variable asique se mueve
+  pedazos.forEach(function (pieza, index) {
+    pieza.style.setProperty(
       "--piece-x",
-      `${pieceDirections[index][0] * horizontalDistance}px`,
+      `${direcciones[index][0] * x}px`,
     );
-    piece.style.setProperty(
+    pieza.style.setProperty(
       "--piece-y",
-      `${pieceDirections[index][1] * verticalDistance}px`,
+      `${direcciones[index][1] * y}px`,
     );
   });
 }
 
 // Agrupa las actualizaciones de scroll y redimensionado en un solo frame.
+// Esto estaba recomendado por la ia
 function scheduleGiftOpeningUpdate() {
   if (openingUpdatePending) return;
   openingUpdatePending = true;
@@ -75,160 +81,145 @@ window.addEventListener("resize", scheduleGiftOpeningUpdate);
 updateGiftOpening();
 
 // Desplaza suavemente la pagina hasta la siguiente seccion indicada.
-function continueToNextSection(num) {
-  // Construye el identificador de la seccion solicitada. Si no se indica
-  // un numero, se usa la seccion 2 por defecto.
-  const nextSection = document.getElementById("section" + (num || 2));
-  if (!nextSection) return;
+function continuar(num) {
+  const seccion = document.getElementById("section" + (num || 2));
+  if (!seccion) return;
 
   // Convierte la posicion relativa de la seccion en una posicion absoluta
   // respecto al documento y calcula la distancia que debe recorrer el scroll.
-  const startY = window.scrollY;
-  const targetY = startY + nextSection.getBoundingClientRect().top;
-  const distance = targetY - startY;
+  const y = window.scrollY;
+  const hacia = y + seccion.getBoundingClientRect().top;
+  const distancia = hacia - y;
 
-  // Define una animacion de 900 milisegundos y guarda el instante inicial
-  // en la primera ejecucion del callback.
+  //Como animar el scroll segun ia
   const duration = 900;
   let startTime;
-
+ 
   function animateScroll(timestamp) {
     if (startTime === undefined) startTime = timestamp;
 
-    // Convierte el tiempo transcurrido en un progreso entre 0 y 1.
     const progress = Math.min((timestamp - startTime) / duration, 1);
 
-    // Aplica una curva suave: acelera al principio y al final mediante
-    // una funcion cubica, evitando un movimiento lineal abrupto.
     const easedProgress =
       progress < 0.5
         ? 4 * progress ** 3
         : 1 - Math.pow(-2 * progress + 2, 3) / 2;
 
-    // Desplaza desde la posicion inicial una fraccion de la distancia total.
-    window.scrollTo(0, startY + distance * easedProgress);
+    window.scrollTo(0, y + distancia * easedProgress);
 
-    // Solicita otro frame hasta alcanzar el 100 % de la animacion.
     if (progress < 1) requestAnimationFrame(animateScroll);
   }
 
   requestAnimationFrame(animateScroll);
 }
 
-// Seccion 2: ajusta el tamaño y el contenido de la carta segun el texto escrito.
+// Seccion 2: ajusta el tamano y el contenido de la carta segun el texto escrito.
 
-const letterCard = document.querySelector(".carta");
-const letterPaper = document.querySelector(".carta .papel");
-const letterHeading = document.querySelector(".carta .papel h3");
-const letterIntro = document.querySelector("#section2 > .d-flex");
+const carta = document.querySelector(".carta");
+const papel = document.querySelector(".carta .papel");
+const papelTitulo = document.querySelector(".carta .papel h3");
+const intro = document.querySelector("#section2 > .d-flex");
 const cartaTextarea = document.getElementById("cartaTextarea");
-const letterLimitMessage = document.getElementById("letterLimitMessage");
+const mensajeLimite = document.getElementById("mensajeLimite");
 // Se conserva la altura inicial para calcular solo el crecimiento causado
 // por el texto escrito, sin contar el espacio base que ya ocupa la carta.
-const initialTextareaHeight = cartaTextarea.scrollHeight;
+const alturaInicial = cartaTextarea.scrollHeight;
 
-// Calcula los limites en cada consulta para tener en cuenta cambios de
-// orientacion, tamano de ventana y posicion de los elementos.
-function getLetterHeightLimits() {
-  // El papel siempre parte de una altura minima proporcional a la carta.
-  const minimumHeight = letterCard.clientHeight * 0.6;
-  const cardRect = letterCard.getBoundingClientRect();
-  const introRect = letterIntro.getBoundingClientRect();
+// Calcula el limite de que tan alta puede ser la carta
+// Depende de la orientacion de la pantalla
+function obtenerLimite() {
+  const alturaMinima = carta.clientHeight * 0.6;
+  const cartaDims = carta.getBoundingClientRect();
+  const introDims = intro.getBoundingClientRect();
 
-  // Solo se limita el papel por el espacio de la introduccion cuando esta
-  // encima de la carta y sus limites horizontales se superponen.
+  // Controla que el texto y la carta no se superpongan
   const introIsAboveCard =
-    introRect.bottom <= cardRect.top &&
-    introRect.right > cardRect.left &&
-    introRect.left < cardRect.right;
+    introDims.bottom <= cartaDims.top &&
+    introDims.right > cartaDims.left &&
+    introDims.left < cartaDims.right;
 
   // Resta 16 px para mantener una separacion visual respecto a la introduccion.
-  const paperBottomAnchor = letterPaper.getBoundingClientRect().bottom;
-  const availableAbovePaper = paperBottomAnchor - introRect.bottom - 16;
+  const paperBottomAnchor = papel.getBoundingClientRect().bottom;
+  const availableAbovePaper = paperBottomAnchor - introDims.bottom - 16;
 
   // El papel no puede superar el 120 % del alto de la carta. Si la
   // introduccion esta encima, tambien se respeta el espacio que queda libre.
-  const baseMaximumHeight = Math.min(
-    letterCard.clientHeight * 1.2,
+  const maximoBase = Math.min(
+    carta.clientHeight * 1.2,
     introIsAboveCard
-      ? Math.max(minimumHeight, availableAbovePaper)
+      ? Math.max(alturaMinima, availableAbovePaper)
       : Number.POSITIVE_INFINITY,
   );
 
-  // En orientacion horizontal se reduce el maximo un 15 %. Se conserva
-  // siempre la altura minima para que el papel no se vuelva demasiado chico.
   const isLandscape = window.matchMedia("(orientation: landscape)").matches;
-  const maximumHeight = Math.max(
-    minimumHeight,
-    baseMaximumHeight * (isLandscape ? 0.85 : 1),
+  const alturaMaxima = Math.max(
+    alturaMinima,
+    maximoBase * (isLandscape ? 0.85 : 1), //Tiene que cambiar dependiendo de la orientacion de la pantalla
+    //Esta hecho un poco a ojo
   );
 
-  // Se mide el relleno vertical para descontarlo luego del espacio interior
-  // disponible para mostrar el textarea dentro del papel.
-  const paperStyles = getComputedStyle(letterPaper);
+  // Sacamos el padding porque lo vamos a necesitar para mas calculos
+  const paperStyles = getComputedStyle(papel);
   const verticalPadding =
     parseFloat(paperStyles.paddingTop) + parseFloat(paperStyles.paddingBottom);
 
   // Cada pixel adicional del textarea aumenta el papel en la misma medida;
   // por eso el texto maximo se obtiene sumando el margen al alto inicial.
-  const maximumTextHeight = Math.max(
-    initialTextareaHeight,
-    initialTextareaHeight + maximumHeight - minimumHeight,
+  const alturaMaximaTexto = Math.max(
+    alturaInicial,
+    alturaInicial + alturaMaxima - alturaMinima,
   );
 
-  // Devuelve juntos los valores usados por el bloqueo de entrada y el ajuste visual.
-  return { minimumHeight, maximumHeight, verticalPadding, maximumTextHeight };
+  // Devuelve todos los valores
+  return { alturaMinima, alturaMaxima, verticalPadding, alturaMaximaTexto };
 }
 
-function showLetterLimitMessage() {
-  // Evita reiniciar la animacion si el aviso ya esta visible.
-  if (!letterLimitMessage.hidden) return;
+function showmensajeLimite() {
+  if (!mensajeLimite.hidden) return;
 
-  letterLimitMessage.hidden = false;
-  letterLimitMessage.classList.remove("active");
-  // Fuerza el recálculo del estilo para que la animacion pueda comenzar de nuevo.
-  void letterLimitMessage.offsetWidth;
-  letterLimitMessage.classList.add("active");
+  mensajeLimite.hidden = false;
+  mensajeLimite.classList.remove("active");
+  void mensajeLimite.offsetWidth;
+  mensajeLimite.classList.add("active");
 }
 
-// Mide el alto que tendria un texto candidato sin dejar cambios temporales
-// en el contenido, el tamano, el cursor o el desplazamiento del textarea.
-function measureTextareaHeight(value) {
-  const previousValue = cartaTextarea.value;
-  const previousHeight = cartaTextarea.style.height;
-  const previousScrollTop = cartaTextarea.scrollTop;
+// Mide el alto que tendria el texto escrito por el usuario
+function calcularTamanoTextArea(value) {
+  const valorTexto = cartaTextarea.value;
+  const alturaAnterior = cartaTextarea.style.height;
+  const scrolleo = cartaTextarea.scrollTop;
   const selectionStart = cartaTextarea.selectionStart;
   const selectionEnd = cartaTextarea.selectionEnd;
   const selectionDirection = cartaTextarea.selectionDirection;
-  let textareaHeight;
+  let altura;
 
+  // Este truquito me lo explico la ia
   try {
     // Al poner el alto en auto, scrollHeight refleja el texto completo
     // y no queda limitado por la altura que tenia antes de esta medicion.
     cartaTextarea.value = value;
     cartaTextarea.style.height = "auto";
-    textareaHeight = cartaTextarea.scrollHeight;
+    altura = cartaTextarea.scrollHeight;
   } finally {
     // La restauracion en finally asegura que el estado visual y la seleccion
     // se recuperen incluso si la medicion falla.
-    cartaTextarea.value = previousValue;
-    cartaTextarea.style.height = previousHeight;
+    cartaTextarea.value = valorTexto;
+    cartaTextarea.style.height = alturaAnterior;
     cartaTextarea.setSelectionRange(
       selectionStart,
       selectionEnd,
       selectionDirection,
     );
-    cartaTextarea.scrollTop = previousScrollTop;
+    // Mantiene la posicion del scroll tras escribir varias lineas
+    cartaTextarea.scrollTop = scrolleo;
   }
 
-  return textareaHeight;
+  return altura;
 }
 
-// Bloquea una insercion antes de que modifique el textarea si el texto
-// resultante requiere mas alto que el permitido.
-function preventLetterOverflow(event) {
-  // Borrar nunca se bloquea. La composicion de texto se valida al finalizar,
-  // porque los teclados de idiomas pueden emitir varias actualizaciones parciales.
+// Bloquea el escribir si supera la altura
+function bloquearTexto(event) {
+  // Borrar nunca se bloquea obviamente
   if (event.inputType.startsWith("delete") || event.isComposing) return;
 
   // El texto puede venir de una tecla, del portapapeles o de un salto de linea.
@@ -241,117 +232,102 @@ function preventLetterOverflow(event) {
       : null);
   if (insertedText === null) return;
 
-  // Construye el valor que resultaria de reemplazar la seleccion actual
-  // por la nueva entrada, igual que haria el navegador al aceptar el evento.
-  const currentValue = cartaTextarea.value;
+  // Creamos la nueva cadena
+  const valor = cartaTextarea.value;
   const selectionStart = cartaTextarea.selectionStart;
   const selectionEnd = cartaTextarea.selectionEnd;
   const nextValue =
-    currentValue.slice(0, selectionStart) +
+    valor.slice(0, selectionStart) +
     insertedText +
-    currentValue.slice(selectionEnd);
-  if (nextValue === currentValue) return;
+    valor.slice(selectionEnd);
+  if (nextValue === valor) return; // Si es igual a la anterior, no pasa nada
 
-  // Si el contenido candidato excede el limite, cancela esta entrada y
-  // conserva el valor actual para que el usuario pueda seguir borrando.
-  const nextTextHeight = measureTextareaHeight(nextValue);
-  if (nextTextHeight > getLetterHeightLimits().maximumTextHeight) {
+  // Si la cadena resultante supera el limite, entonces no podemos aceptarla
+  const nuevoTamano = calcularTamanoTextArea(nextValue);
+  if (nuevoTamano > obtenerLimite().alturaMaximaTexto) {
     event.preventDefault();
-    showLetterLimitMessage();
+    showmensajeLimite();
   }
 }
 
-// Mantiene una copia del ultimo valor aceptado para cubrir entradas que
-// algunos navegadores no exponen completamente en beforeinput.
-let lastAcceptedLetterValue = cartaTextarea.value;
+// Mantiene una copia del ultimo valor aceptado
+let ultimoValor = cartaTextarea.value;
 
+// Funcion para aceptar inputs
+// Hace todos los calculos de tamaño
 function handleLetterInput(event) {
-  // Durante la composicion se permite al teclado terminar de formar el
-  // caracter; la validacion final se ejecuta en compositionend.
-  if (event.isComposing) {
-    resizeLetterPaper();
-    return;
-  }
 
-  const currentValue = cartaTextarea.value;
-  const isDeletion =
+  const valor = cartaTextarea.value;
+  const borra =
     event.inputType.startsWith("delete") ||
-    currentValue.length < lastAcceptedLetterValue.length;
-  let inputRejected = false;
+    valor.length < ultimoValor.length;
+  let rechazado = false;
 
-  if (
-    // Si beforeinput no pudo bloquear la entrada, se mide el valor ya escrito
-    // y se restaura el ultimo valor valido cuando excede el limite.
-    !isDeletion &&
-    measureTextareaHeight(currentValue) >
-      getLetterHeightLimits().maximumTextHeight
+  //Si no esta borrando y el tamaño del textarea supera el limite, 
+  //entonces restauramos el valor anterior
+  if (!borra &&
+    calcularTamanoTextArea(valor) >
+      obtenerLimite().alturaMaximaTexto
   ) {
     const cursorPosition = cartaTextarea.selectionStart;
-    cartaTextarea.value = lastAcceptedLetterValue;
+    cartaTextarea.value = ultimoValor;
     // Ajusta el cursor al valor restaurado para evitar que quede fuera del texto.
     const restoredCursor = Math.min(
       cursorPosition,
-      lastAcceptedLetterValue.length,
+      ultimoValor.length,
     );
     cartaTextarea.setSelectionRange(restoredCursor, restoredCursor);
-    inputRejected = true;
+    rechazado = true;
   } else {
-    // Una eliminacion se acepta siempre, incluso si el contenido aun supera
-    // el nuevo limite despues de cambiar la orientacion de la pantalla.
-    lastAcceptedLetterValue = currentValue;
+    // Sino, actualizamos el ultimo valor aceptado
+    ultimoValor = valor;
   }
 
-  // Actualiza el diseno despues de aceptar o restaurar el contenido.
-  resizeLetterPaper();
-  if (inputRejected) showLetterLimitMessage();
+  resizepapel();
+  if (rechazado) showmensajeLimite();
 }
 
-// Redimensiona el papel y el area de texto sin superar los limites disponibles.
-function resizeLetterPaper() {
+// Redimensiona el papel y el area de texto sin superar los limites
+function resizepapel() {
+
   // Quita la altura fijada anteriormente para medir el contenido completo,
   // incluso si el textarea ya habia llegado a su limite visual.
   cartaTextarea.style.height = "auto";
-  const textareaHeight = cartaTextarea.scrollHeight;
-  const { minimumHeight, maximumHeight, verticalPadding } =
-    getLetterHeightLimits();
+  const altura = cartaTextarea.scrollHeight;
+  const { alturaMinima, alturaMaxima, verticalPadding } =
+    obtenerLimite();
 
-  // Solo cuenta el crecimiento por encima de la altura inicial y lo suma
-  // a la altura minima para obtener el tamano solicitado del papel.
-  const additionalTextHeight = Math.max(
+  const alturaAdicional = Math.max(
     0,
-    textareaHeight - initialTextareaHeight,
+    altura - alturaInicial,
   );
-  const requestedPaperHeight = minimumHeight + additionalTextHeight;
+  const alturaNueva = alturaMinima + alturaAdicional;
 
-  // El papel crece con el texto hasta alcanzar el maximo calculado.
-  const paperHeight = Math.min(requestedPaperHeight, maximumHeight);
+  // Limitamos la altura
+  const alturaPapel = Math.min(alturaNueva, alturaMaxima);
 
-  // Calcula el espacio interior despues de descontar encabezado y relleno.
-  // Se conserva al menos el alto inicial para que el campo siga siendo util.
-  const availableTextHeight = Math.max(
-    initialTextareaHeight,
-    paperHeight - letterHeading.offsetHeight - verticalPadding,
+  // Calcula el alto final que puede tener el textarea, considerando
+  // el alto del papel y el padding vertical que le corresponde y que no se pase de un minimo
+  const alturaFinal = Math.max(
+    alturaInicial,
+    alturaPapel - papelTitulo.offsetHeight - verticalPadding,
   );
 
   // Aplica el alto que cabe dentro del papel y fija el alto correspondiente
   // al papel para que ambos elementos mantengan sus dimensiones coordinadas.
-  cartaTextarea.style.height = `${Math.min(textareaHeight, availableTextHeight)}px`;
-  letterPaper.style.height = `${paperHeight}px`;
+  cartaTextarea.style.height = `${Math.min(altura, alturaFinal)}px`;
+  papel.style.height = `${alturaPapel}px`;
 
-  // Muestra el aviso si el contenido existente excede el maximo; se oculta
-  // cuando el contenido vuelve a estar dentro del limite.
-  const limitExceeded = requestedPaperHeight > maximumHeight;
-  if (limitExceeded) {
-    showLetterLimitMessage();
-  } else if (!limitExceeded) {
-    letterLimitMessage.hidden = true;
-    letterLimitMessage.classList.remove("active");
+  const rechazado = alturaNueva > alturaMaxima;
+  if (rechazado) {
+    showmensajeLimite();
+  } else if (!rechazado) {
+    mensajeLimite.hidden = true;
+    mensajeLimite.classList.remove("active");
   }
 }
 
-// beforeinput evita la mayoria de inserciones antes de aplicarlas; input
-// sirve como respaldo y tambien actualiza el tamano despues de cada cambio.
-cartaTextarea.addEventListener("beforeinput", preventLetterOverflow);
+cartaTextarea.addEventListener("beforeinput", bloquearTexto);
 cartaTextarea.addEventListener("input", handleLetterInput);
 
 // Espera al siguiente frame para validar el texto ya compuesto por el teclado.
@@ -361,9 +337,9 @@ cartaTextarea.addEventListener("compositionend", function () {
   });
 });
 
-// Recalcula los limites cuando cambia el espacio disponible en pantalla.
-window.addEventListener("resize", resizeLetterPaper);
-resizeLetterPaper();
+// Hay que reconsiderar el tamaño dependiendo de la resolucion
+window.addEventListener("resize", resizepapel);
+resizepapel();
 
 
   const btnCont = document.getElementById("continueButtonS2");
@@ -378,13 +354,13 @@ resizeLetterPaper();
 
 function enviarCarta() {
   btnEnviar.classList.add("falloff");
-  letterCard.classList.add("falloff");
+  carta.classList.add("falloff");
   setTimeout(() => {
       h1Main.innerHTML = "¡Se la ha llevado el grinch!";
       h2Main.innerHTML = "De todas formas no hay internet en el Polo Norte, así que no te preocupes.";
     btnCont.hidden = false;
     btnEnviar.hidden = true;
-    letterCard.hidden = true;
+    carta.hidden = true;
     //Ejecutar el gif desde el inicio para que se vea la animacion completa
     const restartedGrinchSource = new URL(grinchSource);
     restartedGrinchSource.searchParams.set("restart", Date.now());
@@ -400,9 +376,9 @@ function firmarCarta() {
   btnFirmar.hidden = true;
   btnEnviar.hidden = false;
   btnEnviar.classList.remove("falloff");
-  letterPaper.classList.add("foldPapel");
-  letterLimitMessage.hidden = true;
-  letterLimitMessage.classList.remove("active");
+  papel.classList.add("foldPapel");
+  mensajeLimite.hidden = true;
+  mensajeLimite.classList.remove("active");
   h1Main.innerHTML = "¡Firma tu carta!";
   h2Main.innerHTML = "¡Tu mensaje llegará a Santa Claus! (espero)";
   setTimeout(() => {
@@ -413,4 +389,11 @@ function firmarCarta() {
       tag.classList.add("sacarTag");
     }
   }, 1000);
+}
+
+
+
+// Seccion 4
+function reiniciar() {
+  window.location.reload();
 }
