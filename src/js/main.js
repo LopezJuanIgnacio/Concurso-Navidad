@@ -15,7 +15,7 @@ const wrapperInicio = document.getElementById("wrapperInicio");
 const regaloImagenes = document.getElementById("regaloImagenes");
 const pista = document.getElementById("pista");
 const regalo = document.querySelector(".regalo");
-const pedazos = document.querySelectorAll(".gift-piece");
+const pedazos = document.querySelectorAll(".pedazo-regalo");
 
 //Multiplica los desplazamientos haciendo que left: -1* vaya a la izquierda
 const direcciones = [
@@ -351,10 +351,13 @@ resizepapel();
   const h2Main = document.querySelector("#section2 h2");
   const grinch = document.querySelector(".grinch");
   const grinchSource = new URL(grinch.getAttribute("src"), document.baseURI);
+  const muehehe = new Audio("./src/sound/Muehehehe.mp3");
 
+  //Se añaden las tags de animacion y se oculta lo que se tenga que ocultar
 function enviarCarta() {
   btnEnviar.classList.add("falloff");
   carta.classList.add("falloff");
+  //Ponemos timeouts para respetar los tiempos
   setTimeout(() => {
       h1Main.innerHTML = "¡Se la ha llevado el grinch!";
       h2Main.innerHTML = "De todas formas no hay internet en el Polo Norte, así que no te preocupes.";
@@ -366,12 +369,17 @@ function enviarCarta() {
     restartedGrinchSource.searchParams.set("restart", Date.now());
     grinch.src = restartedGrinchSource.href;
     grinch.hidden = false;
+    muehehe.currentTime = 0;
+  muehehe.play().catch(function (error) {
+    console.error("No se pudo reproducir el audio:", error);
+  });
     setTimeout(() => {
       grinch.hidden = true;
     }, 5000);
   }, 2000);
 }
 
+//Esta se ejecuta primera
 function firmarCarta() {
   btnFirmar.hidden = true;
   btnEnviar.hidden = false;
@@ -390,10 +398,23 @@ function firmarCarta() {
     }
   }, 1000);
 }
-
+const dia = new Date().getDate();
+const pistaDia = document.getElementById("pista-dia");
+// Seccion 3
+function abrirDia(num){
+  const pieza = document.getElementById("pieza-calendario-" + num);
+  if (!pieza) return;
+  if(num > dia) {
+    pistaDia.hidden = false;
+    setTimeout(() => {
+      pistaDia.hidden = true;
+    }, 3000);
+  }else pieza.classList.add("falloff");
+}
 
 
 // Seccion 4
 function reiniciar() {
   window.location.reload();
+  window.scrollTo({ top: 0, behavior: "smooth" });
 }

@@ -1071,10 +1071,10 @@
 
     <div class="regalo">
       <div class="regaloImagenes" id="regaloImagenes">
-        <img class="gift-piece" src="./src/img/envoltorio/1.png" alt="" />
-        <img class="gift-piece" src="./src/img/envoltorio/2.png" alt="" />
-        <img class="gift-piece" src="./src/img/envoltorio/3.png" alt="" />
-        <img class="gift-piece" src="./src/img/envoltorio/4.png" alt="" />
+        <img class="pedazo-regalo" src="./src/img/envoltorio/1.png" alt="" />
+        <img class="pedazo-regalo" src="./src/img/envoltorio/2.png" alt="" />
+        <img class="pedazo-regalo" src="./src/img/envoltorio/3.png" alt="" />
+        <img class="pedazo-regalo" src="./src/img/envoltorio/4.png" alt="" />
       </div>
       <div class="pista" id="pista">
         Desliza hacia abajo
@@ -1114,7 +1114,7 @@
           A ver, esos ya son demasiados regalos, ¿no?
         </p>
       </div>
-      <div class="d-flex justify-content-center align-items-center flex-column text-center p-1 w-100" id="mainS2">
+      <div class="d-flex justify-content-center align-items-center flex-column text-center p-1 w-100" >
         <h1>¡Escribe tu carta a Santa!</h1>
         <h2>Espero que te hayas portado bien</h2>
         <div class="btn-sb" onclick="firmarCarta()" id="firmarButtonS2" >
@@ -1184,9 +1184,9 @@
         <img src="./src/img/regalos.png" alt="Regalos" />
         <img src="./src/img/regalos.png" alt="Regalos" />
       </div>
-      <div class="d-flex justify-content-center align-items-center flex-column text-center p-1 w-100" id="mainS2">
+      <div class="d-flex justify-content-center align-items-center flex-column text-center p-1 m-1" id="section3-content">
         <h1>¡Calendario de Adviento!</h1>
-        <h2>No los intentes canjear, no habia presupuesto para codigos reales...</h2>
+        <h2>No los intentes canjear, no habia presupuesto para codigos de verdad...</h2>
             <div class="btn-sb" onclick="continuar(4)">
                 <h3 class="btn-sb-text">Continuar</h3>
                 <img
@@ -1206,6 +1206,35 @@
                 />
               </div>
       </div>
+      <div class="calendario-container">
+        <p class="mensajeLimite" id="pista-dia" role="status" aria-live="polite" hidden>
+          Eh, no vale hacer trampa, ¡espera al día correcto!
+        </p>
+        <div class="techo">
+          <svg
+            viewBox="0 0 100 100"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <polygon points="50,0 100,100 0,100" />
+          </svg>
+        </div>
+        <div class="calendario">
+            <div class="pieza-calendario">
+              <img src="./src/img/calendarioItems/1.jpg" alt="Día 1" />
+              <p>Día 1 - Labial Guslain</p>
+              <p>1234-1234-1234-1234</p>
+              <div class="tapa" id="pieza-calendario-1" onclick="abrirDia(1)">1</div>
+            </div>
+            <div class="pieza-calendario">
+              <img src="./src/img/calendarioItems/2.jpg" alt="Día 2" />
+              <p>Día 2 - Labial Guslain</p>
+              <p>1234-1234-1234-1234</p>
+              <div class="tapa" id="pieza-calendario-2" onclick="abrirDia(2)">2</div>
+            </div>
+        </div>
+      </div>
     </section>
     <section id="section4">
       <div class="guirnaldas">
@@ -1217,7 +1246,7 @@
         <img src="./src/img/separador.png" alt="Separador" />
         <img src="./src/img/separador.png" alt="Separador" />
       </div>
-      <div class="d-flex justify-content-center align-items-center flex-column text-center p-1 w-100" id="mainS2">
+      <div class="d-flex justify-content-center align-items-center flex-column text-center p-1" >
         <h1>¡Feliz Navidad!</h1>
         <h2>Espero que te haya gustado</h2>
         <div class="btn-sb" onclick="reiniciar()" >
