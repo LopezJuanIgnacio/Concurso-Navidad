@@ -26,6 +26,16 @@
   --Green: #2f5132;
   --Brown: #6b4e37;
   --Burgundy: #722f37;
+  --Gold: #d4af37;
+  scrollbar-color: var(--Green) transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--Green);
+}
+
+::-webkit-scrollbar-track {
+  background-color: transparent;
 }
 
 * {
@@ -224,6 +234,17 @@ h2 {
   text-align: center;
   -webkit-text-stroke: 0.2px var(--Brown);
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.linkGit {
+  color: var(--Cream);
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.linkGit:hover {
+  color: var(--Sage);
+  text-decoration: underline;
 }
 
 div.d-flex {
@@ -506,14 +527,36 @@ div.d-row {
     flex-direction: column-reverse;
     justify-content: center;
     align-items: center;
-    padding: 150px 0;
+    max-height: 100vh;
+    padding: 100px 0;
   }
   #section2 h1 {
-    font-size: 3rem;
+    font-size: 2.5rem;
   }
-  .carta {
-    width: 90vw;
-    height: 65vh;
+  #section2 .btn-sb {
+    max-width: 12rem;
+    max-height: 3rem;
+  }
+  #section2 .btn-sb .btn-sb-text {
+    font-size: 1rem;
+  }
+
+  #section2 .carta > .papel h3 {
+    font-size: 1.5rem;
+  }
+
+  #section2 .carta > .papel textarea {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+  #section2 .carta > .papel h3 {
+    font-size: 1.5rem;
+  }
+
+  #section2 .carta > .papel textarea {
+    font-size: 0.75rem;
   }
 }
 
@@ -554,7 +597,7 @@ div.d-row {
   box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
   z-index: 3;
   clip-path: polygon(0 0, 50% 42%, 100% 0, 100% 100%, 0 100%);
-  border: 4px solid var(--Cream);
+  border: 4px solid var(--Gold);
 }
 .carta .pliegue {
   position: absolute;
@@ -575,7 +618,7 @@ div.d-row {
 
 .carta .pliegue polygon {
   fill: var(--Burgundy);
-  stroke: var(--Cream);
+  stroke: var(--Gold);
   stroke-width: 4;
   stroke-opacity: 0;
   vector-effect: non-scaling-stroke;
@@ -720,6 +763,7 @@ div[hidden] {
     transform: translateY(100vh) rotate(-8deg);
     transform-origin: top right;
     opacity: 0;
+    display: none;
   }
 }
 
@@ -834,18 +878,35 @@ div[hidden] {
   border-radius: 20px;
 }
 
+#pista-dia{
+  left: -37.5%;
+}
+
 @media (max-width: 1200px) {
   #section3 {
     flex-direction: column;
-    padding: 10px 75px;
+    padding: 40px 10px 50px 10px;
   }
   #section3 h1 {
-    font-size: 3rem;
+    font-size: 2.5rem;
+  }
+  #section3 h2 {
+    font-size: 1rem;
+  }
+  #section3 .btn-sb {
+    max-width: 12rem;
+    max-height: 3rem;
   }
   .calendario-container {
-    width: 90vw;
-    height: 65vh;
+    width: 100vw;
   }
+  .calendario{
+    overflow-y: auto;
+    height: auto;
+    max-height: 100%;
+    min-height: 0;
+  }
+
 }
 
 .calendario-container {
@@ -864,42 +925,23 @@ div[hidden] {
   justify-content: center;
   align-content: flex-start;
   align-items: flex-start;
-  gap: 0.75rem;
+  gap: 0.25rem;
   min-width: 300px;
   min-height: 400px;
   width: 100%;
   height: 100%;
   background-image: url("../img/fondoCalendario.jpg");
+  background-attachment: local;
   background-position: bottom center;
   background-repeat: repeat;
   border: 4px dashed var(--Cream);
-  padding: 10px;
+  padding: 5px;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5),
+    0 8px 2px rgba(0, 0, 0, 0.2),
+    8px 0 2px rgba(0, 0, 0, 0.2);
 }
 
-.techo {
-  width: 100%;
-  height: clamp(4rem, 18vh, 12rem);
-  background-image: url("../img/fondoTecho.jpg");
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  clip-path: polygon(50% 0, 100% 100%, 0 100%);
-}
 
-.techo svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-  overflow: visible;
-}
-
-.techo polygon {
-  fill: transparent;
-  stroke: var(--Cream);
-  stroke-width: 6;
-  stroke-opacity: 0;
-  vector-effect: non-scaling-stroke;
-}
 
 .calendario > .pieza-calendario {
   position: relative;
@@ -908,10 +950,10 @@ div[hidden] {
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  gap: 3px;
+  gap: 2px;
   backdrop-filter: brightness(0.5);
   border: 4px dotted var(--Cream);
-  padding: 5px;
+  padding: 2px;
   width: fit-content;
   height: fit-content;
   max-width: min(9rem, calc((100% - 0.75rem) / 2));
@@ -923,17 +965,21 @@ div[hidden] {
   object-fit: contain;
   object-position: center;
   border-radius: 4px;
-  max-width: min(25vw, 100%);
-  max-height: 25vh;
+  max-width: min(10vw, 100%);
+  max-height: 10vh;
 }
 .calendario > .pieza-calendario > p{
   font-family: "Playfair Display", serif;
   font-weight: 600;
-  font-size: 0.75rem;
+  font-size: 0.5rem;
   color: white;
   text-align: center;
   overflow-wrap: anywhere;
   text-shadow: 0 0 0 rgba(0, 0, 0,1);
+}
+
+.calendario > .pieza-calendario:nth-child(25) > .tapa{
+  color: var(--Gold);
 }
 
 .calendario > .pieza-calendario > .tapa{
@@ -949,8 +995,11 @@ div[hidden] {
   align-items: center;
   text-align: center;
   font-family: "Playfair Display", cursive;
-  font-size: 2rem;
+  font-weight: 600;
+  font-style: italic;
+  font-size: 4rem;
   color: var(--Cream);
+  border: 4px dashed var(--Cream);
   cursor:pointer;
 }
 
@@ -958,6 +1007,7 @@ div[hidden] {
 #section4 {
   z-index: 3;
   overflow: visible;
+  background: linear-gradient(to left, var(--Burgundy) 0%, var(--Cream) 3%, var(--Cream) 97%, var(--Burgundy) 100%);
 }
 
 #section4 > .guirnaldas {
@@ -965,5 +1015,20 @@ div[hidden] {
 }
 
 #section4 > .guirnaldas img {
-  height: 75svh;
+  height: 50svh;
+}
+
+.circulo{
+  border-radius: 50%;
+  border: 4px solid var(--Gold);
+  animation: girar 5s linear infinite;
+}
+
+@keyframes girar {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
 }
