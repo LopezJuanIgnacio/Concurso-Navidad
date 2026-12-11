@@ -77,7 +77,7 @@ section {
 .wrapperInicio > #section1 {
   position: sticky;
   top: 0;
-  z-index: 2;
+  z-index: 4;
   height: 100vh;
   height: 100svh;
   overflow: visible;
@@ -236,15 +236,16 @@ h2 {
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
 }
 
-.linkGit {
+a {
   color: var(--Cream);
   text-decoration: none;
   transition: all 0.3s ease-in-out;
 }
 
-.linkGit:hover {
+a:hover {
   color: var(--Sage);
   text-decoration: underline;
+  transition: all 0.3s ease-in-out;
 }
 
 div.d-flex {
@@ -336,8 +337,7 @@ div.d-row {
   max-width: fit-content;
 }
 
-#section3 > .guirnaldas,
-#section4 > .guirnaldas {
+#section3 > .guirnaldas {
   top: 0;
   right: 0;
   bottom: auto;
@@ -347,10 +347,25 @@ div.d-row {
   transform: translateY(-50%);
 }
 
-#section3 > .guirnaldas img,
-#section4 > .guirnaldas img {
+#section3 > .guirnaldas img {
   margin: 0 -10px;
   height: 100%;
+  max-width: none;
+}
+
+#section3 > .separador-section3 {
+  top: auto;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: clamp(8rem, 20svh, 14rem);
+  z-index: 5;
+  transform: translateY(50%);
+}
+
+#section3 > .separador-section3 img {
+  margin: 0 -10px;
+  height: 50svh;
   max-width: none;
 }
 
@@ -430,12 +445,6 @@ div.d-row {
   top: auto;
   bottom: 2px;
   rotate: 180deg;
-}
-
-.topbar a:hover {
-  color: var(--Sage);
-  text-decoration: underline;
-  transition: all 0.3s ease-in-out;
 }
 
 /*Button Snowman*/
@@ -723,7 +732,8 @@ div.d-row {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
   z-index: 1000;
 }
-.mensajeLimite.active {
+.mensajeLimite.active,
+#pista-dia.active {
   animation: fadein 1s ease-in-out;
 }
 .mensajeLimite[hidden] {
@@ -863,7 +873,7 @@ div[hidden] {
     var(--Cream),
     var(--Brown)
   );
-  z-index: 2;
+  z-index: 4;
   overflow: visible;
   padding: 0 50px;
 }
@@ -878,7 +888,7 @@ div[hidden] {
   border-radius: 20px;
 }
 
-#pista-dia{
+#pista-dia {
   left: -37.5%;
 }
 
@@ -900,13 +910,20 @@ div[hidden] {
   .calendario-container {
     width: 100vw;
   }
-  .calendario{
+  .calendario {
     overflow-y: auto;
     height: auto;
     max-height: 100%;
     min-height: 0;
   }
-
+  #pista-dia {
+    left: 50%;
+    top: 50%;
+    bottom: auto;
+    transform: translate(-50%, -50%);
+    background-color: var(--Green);
+    border: 2px dashed var(--Cream);
+  }
 }
 
 .calendario-container {
@@ -936,12 +953,11 @@ div[hidden] {
   background-repeat: repeat;
   border: 4px dashed var(--Cream);
   padding: 5px;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5),
+  box-shadow:
+    inset 0 0 10px rgba(0, 0, 0, 0.5),
     0 8px 2px rgba(0, 0, 0, 0.2),
     8px 0 2px rgba(0, 0, 0, 0.2);
 }
-
-
 
 .calendario > .pieza-calendario {
   position: relative;
@@ -968,21 +984,21 @@ div[hidden] {
   max-width: min(10vw, 100%);
   max-height: 10vh;
 }
-.calendario > .pieza-calendario > p{
+.calendario > .pieza-calendario > p {
   font-family: "Playfair Display", serif;
   font-weight: 600;
   font-size: 0.5rem;
   color: white;
   text-align: center;
   overflow-wrap: anywhere;
-  text-shadow: 0 0 0 rgba(0, 0, 0,1);
+  text-shadow: 0 0 0 rgba(0, 0, 0, 1);
 }
 
-.calendario > .pieza-calendario:nth-child(25) > .tapa{
+.calendario > .pieza-calendario:nth-child(25) > .tapa {
   color: var(--Gold);
 }
 
-.calendario > .pieza-calendario > .tapa{
+.calendario > .pieza-calendario > .tapa {
   position: absolute;
   top: 0;
   left: 0;
@@ -994,34 +1010,78 @@ div[hidden] {
   justify-content: center;
   align-items: center;
   text-align: center;
-  font-family: "Playfair Display", cursive;
+  font-family: "Playfair Display";
   font-weight: 600;
   font-style: italic;
   font-size: 4rem;
   color: var(--Cream);
   border: 4px dashed var(--Cream);
-  cursor:pointer;
+  cursor: pointer;
+  line-height: 1;
+  padding-bottom: 0.3em;
 }
 
 /*Seccion 4*/
 #section4 {
   z-index: 3;
-  overflow: visible;
-  background: linear-gradient(to left, var(--Burgundy) 0%, var(--Cream) 3%, var(--Cream) 97%, var(--Burgundy) 100%);
+  overflow: hidden;
+  isolation: isolate;
+  --progress: 0;
+  --liston-x: -150vw;
+  /*background: linear-gradient(to left, var(--Burgundy) 0%, var(--Cream) 3%, var(--Cream) 97%, var(--Burgundy) 100%);*/
+  background-image: url("../img/seccion4/fondoS4.jpg");
+  background-position: center;
+  background-repeat: repeat;
 }
 
-#section4 > .guirnaldas {
-  height: clamp(8rem, 20svh, 14rem);
+#section4::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(90vw, 210.9vh);
+  height: min(90vh, 38.4vw);
+  --liston-rotation: 10deg;
+  transform: translate(calc(-50% + var(--liston-x)), -50%)
+    rotate(var(--liston-rotation));
+  background-image: url("../img/seccion4/liston.png");
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 5;
+  opacity: var(--progress);
+  pointer-events: none;
 }
 
-#section4 > .guirnaldas img {
-  height: 50svh;
-}
-
-.circulo{
+.circulo {
+  position: absolute;
   border-radius: 50%;
-  border: 4px solid var(--Gold);
-  animation: girar 5s linear infinite;
+  border: 4px dashed var(--Gold);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transform-origin: center;
+  translate: -50% -50%;
+  scale: var(--progress, 1);
+  opacity: var(--progress, 1);
+  top: var(--top, 50%);
+  left: var(--left, 50%);
+}
+
+.circulo.textura1 {
+  background-image: url("../img/seccion4/textura1.jpg");
+  z-index: 11;
+  width: 30vw;
+  height: 30vw;
+  animation: girar 10s linear infinite;
+}
+
+.circulo.textura2 {
+  background-image: url("../img/seccion4/textura2.jpg");
+  z-index: 10;
+  width: 35vw;
+  height: 35vw;
+  animation: girarReves 15s linear infinite;
 }
 
 @keyframes girar {
@@ -1030,5 +1090,164 @@ div[hidden] {
   }
   100% {
     transform: rotate(360deg);
+  }
+}
+
+@keyframes girarReves {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(-360deg);
+  }
+}
+
+#mainS4 {
+  position: relative;
+  z-index: 10;
+  gap: 0.35rem;
+  padding: 0.3rem;
+  transform: translateY(-4.3vw);
+}
+
+#mainS4 h1 {
+  font-size: clamp(1.5rem, 4.2vw, 4rem);
+  line-height: 1.1;
+}
+
+#mainS4 h2 {
+  font-size: clamp(0.75rem, 1.4vw, 1.25rem);
+  line-height: 1.15;
+}
+
+#mainS4 .btn-sb {
+  --btn-img-size: clamp(0.75rem, 2.5vw, 2.5rem);
+  padding: clamp(0.25rem, 0.8vw, 0.35rem) clamp(0.5rem, 1.5vw, 0.8rem);
+}
+
+#mainS4 .btn-sb .btn-sb-sm {
+  max-width: var(--btn-img-size);
+  max-height: var(--btn-img-size);
+}
+
+#mainS4 .btn-sb-text {
+  font-size: clamp(0.75rem, 1.5vw, 1.1rem);
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  #mainS4 {
+    gap: 0.2rem;
+    padding: 0.2rem;
+  }
+
+  #mainS4 h1 {
+    font-size: clamp(1rem, 5.5vw, 2rem);
+  }
+
+  #mainS4 h2 {
+    font-size: clamp(0.65rem, 2.3vw, 1rem);
+  }
+
+  #mainS4 .btn-sb {
+    --btn-img-size: clamp(0.5rem, 2.5vw, 1.1rem);
+    min-height: 1.5rem;
+    padding: 0.1rem clamp(0.35rem, 1vw, 0.5rem);
+  }
+
+  #mainS4 .btn-sb-text {
+    font-size: clamp(0.7rem, 2.1vw, 1rem);
+  }
+}
+
+@media (max-height: 500px) {
+  #section4::before {
+    width: min(90vw, 210.9vh);
+    height: min(90vh, 38.4vw);
+    --liston-rotation: 0deg;
+  }
+
+  #mainS4 {
+    transform: translateY(-4.3vw);
+  }
+}
+
+@media (min-width: 601px) and (max-width: 768px) {
+  #section4::before {
+    width: 97vw;
+    height: 41.5vw;
+    --liston-rotation: 0deg;
+  }
+
+  #mainS4 {
+    transform: translateY(-4.67vw);
+  }
+
+  #mainS4 h2 {
+    font-size: clamp(0.65rem, 2.6vw, 1rem);
+  }
+
+  #mainS4 .btn-sb-text {
+    font-size: clamp(0.85rem, 2.7vw, 1.1rem);
+  }
+}
+
+@media (max-width: 600px) {
+  #section4::before {
+    width: 150vw;
+    height: 64.2vw;
+    --liston-rotation: 0deg;
+  }
+
+  #mainS4 {
+    transform: translateY(-7.22vw);
+  }
+
+  #mainS4 h1 {
+    font-size: clamp(1.2rem, 6vw, 2.25rem);
+  }
+
+  #mainS4 h2 {
+    font-size: clamp(0.65rem, 2.6vw, 1rem);
+  }
+
+  #mainS4 .btn-sb {
+    --btn-img-size: clamp(0.5rem, 3vw, 1.1rem);
+  }
+
+  #mainS4 .btn-sb-text {
+    font-size: clamp(0.85rem, 2.7vw, 1.1rem);
+  }
+
+}
+
+@media (max-width: 480px), (max-height: 500px) and (orientation: landscape) {
+  #mainS4 h1,
+  #mainS4 h2,
+  #mainS4 .btn-sb-text {
+    -webkit-text-stroke: 0;
+    text-shadow: none;
+  }
+}
+
+@media (max-width: 1200px) {
+  .circulo.textura1 {
+    width: 40vw;
+    height: 40vw;
+  }
+  .circulo.textura2 {
+    width: 50vw;
+    height: 50vw;
+  }
+}
+
+@media (max-width: 768px) {
+  .circulo.textura1 {
+    width: 60vw;
+    height: 60vw;
+  }
+  .circulo.textura2 {
+    width: 75vw;
+    height: 75vw;
   }
 }

@@ -405,9 +405,11 @@ function abrirDia(num){
   const pieza = document.getElementById("pieza-calendario-" + num);
   if (!pieza) return;
   if(num > dia) {
+    pistaDia.classList.add("active");
     pistaDia.hidden = false;
     setTimeout(() => {
       pistaDia.hidden = true;
+      pistaDia.classList.remove("active");
     }, 3000);
   }else pieza.classList.add("falloff");
 }
@@ -418,3 +420,30 @@ function reiniciar() {
   window.location.reload();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
+
+
+//Funcion que hace que si se esta en vertical, los circulos se ponen a extremos opuestos
+
+const circulos = document.querySelectorAll(".circulo");
+const mains4 = document.querySelector("#section4");
+
+//Funcion parecida a la de abrir el regalo
+//El scroll esta vez funciona para hacer crecer los circulos y el liston
+//Para que de verdad se note el efecto, la animacion va desde el 80% hasta el 100% de la pagina
+function scrollCirculos() {
+  const rango = document.body.scrollHeight - window.innerHeight;
+  const scrolleado = window.scrollY;
+  const progreso = Math.min(Math.max((scrolleado - rango * 0.8) / (rango * 0.2), 0), 1);
+  circulos.forEach((circulo) => {
+    circulo.style.setProperty("--progress", progreso);
+  });
+  mains4.style.setProperty("--progress", progreso);
+  mains4.style.setProperty(
+    "--liston-x",
+    `${-window.innerWidth * 1.5 * (1 - progreso)}px`,
+  );
+}
+
+window.addEventListener("scroll", scrollCirculos, { passive: true });
+window.addEventListener("resize", scrollCirculos, { passive: true });
+scrollCirculos();
