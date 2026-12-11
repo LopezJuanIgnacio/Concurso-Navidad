@@ -417,8 +417,8 @@ function abrirDia(num){
 
 // Seccion 4
 function reiniciar() {
-  window.location.reload();
   window.scrollTo({ top: 0, behavior: "smooth" });
+  window.location.reload();
 }
 
 
